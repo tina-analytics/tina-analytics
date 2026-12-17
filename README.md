@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I'm Tina
 
-<!--
-**tina-analytics/tina-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Data Analyst with a background in business operations, sales performance reporting, and data analysis.
 
-Here are some ideas to get you started:
+I'm building hands-on projects to strengthen my skills in SQL, Excel, and data visualization, with a focus on turning data into actionable business insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+SQL: MySQL, JOINs, CTEs, Window Functions, Data Aggregation
+
+Excel: Data Cleaning, PivotTables, Data Analysis
+
+Tools: Git, GitHub, VS Code
+
+## Featured Projects
+
+### 1. E-commerce Sales Performance Analysis
+
+A SQL-based project analyzing sales performance across regions, customers, products, and time periods.
+
+**Key Skills:** MySQL, JOINs, CTEs, Window Functions, Business Metrics
+
+[View Project](https://github.com/tina-analytics/e-commerce-sales-performance-analysis)
